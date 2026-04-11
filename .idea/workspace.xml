@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0de831bd-1fad-4e09-b73e-149512b6e6de" name="更改" comment="“init”">
+      <change afterPath="$PROJECT_DIR$/.claude/skills/auto-coder/SKILL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/auto-coder/references/01-overview.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/auto-coder/references/02-features.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/auto-coder/references/03-tech-stack.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/auto-coder/references/04-testing.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/auto-coder/references/05-architecture.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/auto-coder/references/06-schedule.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/auto-coder/references/07-future.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/auto-coder/scripts/sync_spec.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/interview-prep/SKILL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/interview-prep/references/project_knowledge.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/interview-prep/references/question_bank.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/interview-prep/references/report_template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/package/SKILL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/package/scripts/clean.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/project-learner/SKILL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/project-learner/references/LEARNING_PROGRESS.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/project-review/SKILL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/project-review/references/question_bank.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/project-review/review_progress.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qa-tester/QA_TEST_PLAN.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qa-tester/QA_TEST_PROGRESS.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qa-tester/SKILL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qa-tester/references/test_patterns.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qa-tester/scripts/qa_bootstrap.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qa-tester/scripts/qa_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qa-tester/scripts/qa_multistep.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/qa-tester/scripts/qa_validate_notes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/resume-writer/SKILL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/resume-writer/references/project_highlights.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/resume-writer/references/resume_principles.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/setup/SKILL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/setup/references/new_provider_guide.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/setup/references/provider_profiles.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/setup/references/settings_template.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/skill-creator/SKILL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/skill-creator/references/output-patterns.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/skill-creator/references/workflows.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/skill-creator/scripts/init_skill.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/skill-creator/scripts/package_skill.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.claude/skills/skill-creator/scripts/quick_validate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DEV_SPEC.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/prompts/chunk_refinement.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/prompts/image_captioning.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/prompts/metadata_enrichment.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/prompts/rerank.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/settings.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/test_credentials.yaml.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/evaluate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/ingest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/query.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/start_dashboard.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/query_engine/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/query_engine/dense_retriever.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/query_engine/fusion.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/query_engine/hybrid_search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/query_engine/query_processor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/query_engine/reranker.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/query_engine/sparse_retriever.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/response/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/response/citation_generator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/response/multimodal_assembler.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/response/response_builder.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/trace/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/trace/trace_collector.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/trace/trace_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/types.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/chunking/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/chunking/document_chunker.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/document_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/embedding/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/embedding/batch_processor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/embedding/dense_encoder.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/embedding/sparse_encoder.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/pipeline.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/storage/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/storage/bm25_indexer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/storage/image_storage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/storage/vector_upserter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/transform/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/transform/base_transform.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/transform/chunk_refiner.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/transform/image_captioner.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/transform/metadata_enricher.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/embedding/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/embedding/azure_embedding.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/embedding/base_embedding.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/embedding/embedding_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/embedding/ollama_embedding.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/embedding/openai_embedding.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/evaluator/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/evaluator/base_evaluator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/evaluator/custom_evaluator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/evaluator/evaluator_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/llm/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/llm/azure_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/llm/azure_vision_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/llm/base_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/llm/base_vision_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/llm/deepseek_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/llm/llm_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/llm/ollama_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/llm/openai_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/llm/openai_vision_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/loader/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/loader/base_loader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/loader/file_integrity.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/loader/pdf_loader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/reranker/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/reranker/base_reranker.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/reranker/cross_encoder_reranker.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/reranker/llm_reranker.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/reranker/reranker_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/splitter/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/splitter/base_splitter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/splitter/recursive_splitter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/splitter/splitter_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/vector_store/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/vector_store/base_vector_store.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/vector_store/chroma_store.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/libs/vector_store/vector_store_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/mcp_server/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/mcp_server/protocol_handler.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/mcp_server/server.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/mcp_server/tools/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/mcp_server/tools/get_document_summary.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/mcp_server/tools/list_collections.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/mcp_server/tools/query_knowledge_hub.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/dashboard/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/dashboard/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/dashboard/pages/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/dashboard/pages/data_browser.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/dashboard/pages/evaluation_panel.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/dashboard/pages/ingestion_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/dashboard/pages/ingestion_traces.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/dashboard/pages/overview.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/dashboard/pages/query_traces.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/dashboard/services/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/dashboard/services/config_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/dashboard/services/data_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/dashboard/services/trace_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/evaluation/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/evaluation/composite_evaluator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/evaluation/eval_runner.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/evaluation/ragas_evaluator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/observability/logger.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/conftest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/e2e/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/e2e/test_dashboard_smoke.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/e2e/test_data_ingestion.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/e2e/test_mcp_client.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/e2e/test_recall.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/generate_blogger_intro_pdf.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/generate_complex_pdf.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/generate_qa_test_pdfs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/golden_test_set.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/noisy_chunks.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/sample_documents/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/sample_documents/blogger_intro.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/sample_documents/chinese_long_doc.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/sample_documents/chinese_table_chart_doc.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/sample_documents/chinese_technical_doc.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/sample_documents/complex_technical_doc.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/sample_documents/generate_pdfs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/sample_documents/sample.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/sample_documents/simple.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/sample_documents/test_vision_llm.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/fixtures/sample_documents/with_images.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/integration/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/integration/test_chroma_store_roundtrip.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/integration/test_chunk_refiner_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/integration/test_dense_encoder_azure.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/integration/test_hybrid_search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/integration/test_ingestion_pipeline.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/integration/test_ingestion_trace.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/integration/test_mcp_server.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/integration/test_metadata_enricher_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/integration/test_pdf_loader_integration.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/integration/test_query_trace.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/integration/test_reranker_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/integration/test_vision_llm_integration.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_azure_vision_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_batch_processor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_bm25_indexer_roundtrip.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_chunk_refiner.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_composite_evaluator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_config_loading.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_core_types.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_cross_encoder_reranker.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_custom_evaluator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_dashboard_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_dense_encoder.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_dense_retriever.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_document_chunker.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_document_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_embedding_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_embedding_providers_smoke.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_eval_runner.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_evaluation_panel.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_file_integrity.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_fusion_rrf.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_get_document_summary.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_image_storage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_jsonl_logger.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_list_collections.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_llm_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_llm_providers_smoke.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_llm_reranker.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_loader_pdf_contract.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_metadata_enricher_contract.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_multimodal_assembler.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_ollama_embedding.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_ollama_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_pipeline_progress.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_protocol_handler.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_query_processor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_ragas_evaluator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_recursive_splitter_lib.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_reranker_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_reranker_fallback.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_response_builder.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_smoke_imports.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_sparse_encoder.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_sparse_retriever.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_splitter_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_trace_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_trace_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_vector_store_contract.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_vector_upserter_idempotency.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/test_vision_llm_factory.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="dev" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RESET_MODE" value="HARD" />
+    <option name="UPDATE_TYPE" value="REBASE" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;17685024543&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/17685024543/Specflow-RAG.git&quot;,
+    &quot;accountId&quot;: &quot;76e05eb5-6197-46ae-9b40-23f2694b0d39&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="3C1hRy6U8ZbYBA2XZP7QCElYCXQ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;dev&quot;,
+    &quot;last_opened_file_path&quot;: &quot;F:/workspace/AI/Specflow-RAG&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="F:\workspace\AI\Specflow-RAG" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-a71380e98a7c-JavaScript-PY-252.28539.27" />
+        <option value="bundled-python-sdk-07523f343e4f-968fe969f28a-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.28539.27" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="0de831bd-1fad-4e09-b73e-149512b6e6de" name="更改" comment="" />
+      <created>1775558979411</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1775558979411</updated>
+      <workItem from="1775558980714" duration="306000" />
+      <workItem from="1775715728870" duration="241000" />
+      <workItem from="1775887621604" duration="518000" />
+    </task>
+    <task id="LOCAL-00001" summary="“init”">
+      <option name="closed" value="true" />
+      <created>1775559188352</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1775559188352</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="RECENT_FILTERS">
+      <map>
+        <entry key="Branch">
+          <value>
+            <list>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="dev" />
+                </option>
+              </RecentGroup>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="main" />
+                </option>
+              </RecentGroup>
+            </list>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="“init”" />
+    <option name="LAST_COMMIT_MESSAGE" value="“init”" />
+  </component>
+</project>
